@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
+  <title>点一点·动物蛋世界</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <main class="game-shell">
+    <section class="stage" aria-label="点一点动物蛋世界游戏">
+      <div class="sky">
+        <span class="cloud cloud-a"></span>
+        <span class="cloud cloud-b"></span>
+        <span class="cloud cloud-c"></span>
+      </div>
+
+      <header class="hud">
+        <div>
+          <p class="eyebrow">Animal Egg World</p>
+          <h1>点一点·动物蛋世界</h1>
+        </div>
+        <div class="score-card">
+          <span>孵化</span>
+          <strong id="score">0</strong>
+        </div>
+      </header>
+
+      <div class="message" id="message">点一下动物，听英文，再点蛋孵化新朋友</div>
+
+      <button class="animal" id="animalButton" type="button" aria-label="点击动物">
+        <span class="animal-shadow"></span>
+        <span class="animal-emoji" id="animalEmoji">🐣</span>
+        <span class="animal-name">
+          <strong id="animalEn">Chicken</strong>
+          <span id="animalCn">鸡</span>
+        </span>
+      </button>
+
+      <button class="egg hidden" id="eggButton" type="button" aria-label="点击蛋孵化">
+        <span class="egg-shine"></span>
+        <span class="crack crack-a"></span>
+        <span class="crack crack-b"></span>
+      </button>
+
+      <div class="grass">
+        <span></span><span></span><span></span><span></span><span></span>
+      </div>
+
+      <nav class="dock" aria-label="动物列表">
+        <button id="prevAnimal" type="button" aria-label="上一个动物">‹</button>
+        <div class="mini-list" id="miniList"></div>
+        <button id="nextAnimal" type="button" aria-label="下一个动物">›</button>
+      </nav>
+    </section>
+
+    <aside class="rotate-tip">
+      <div class="phone-icon"></div>
+      <p>请横屏打开</p>
+    </aside>
+  </main>
+
+  <script src="./game.js"></script>
+</body>
+</html>
